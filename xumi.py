@@ -698,7 +698,7 @@ def parse_args(argv: list[str] | None = None) -> Config:
             "default: stdin."
         ),
     )
-    args = cli.parse_args()
+    args = cli.parse_args(argv)
 
     # Validate option combinations
     if args.boundary_insertions and args.aligned_only:
